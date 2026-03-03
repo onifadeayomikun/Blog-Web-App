@@ -1,0 +1,38 @@
+<%- include("partials/header.ejs") %>
+<main>
+<div class="container1">
+    <p class="blogName">Ayomikun's Blog</p>
+    <div class="dropdown">
+        <button onclick="toggleMenu()" class="dropbtn">Menu</button>
+        <div class="dropdownContent" id="menu">
+            <p class="links"><a href="/">HOME</a></p> 
+            <p class="links"><a href="/about">ABOUT</a></p>
+            <p class="links"><a href="/contact">CONTACT</a></p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+  <h2>Hey, I'm Ayomikun,<br/>I write when I feel like</h2>
+
+  <p class="bio">
+    I won't label myself a writer just yet, consistency would determine that. This whole blogging is more of a test run. I want to leave something here though, it's a quote which says; even a clean man would make a stain in a dirty house.
+    <br/><br/>
+    Feel free to read my writings and <span><a style="background-color: white; color: rgb(126, 125, 125); padding: 0;" href="/contact">contact me</a></span>. Cheers.
+  </p>
+
+
+  <div class="posts">
+    <h3>To read my recent writings, click <span><a style="background-color: white; color: rgb(103, 99, 99); padding: 0;" href="/">here</a></span></h3>
+
+  </div>
+</div>
+
+</main>
+<script>
+    function toggleMenu() {
+        document.getElementById('menu').classList.toggle('open');
+    }
+</script>
+
+<%- include("partials/footer.ejs") %>

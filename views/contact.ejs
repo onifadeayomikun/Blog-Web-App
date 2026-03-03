@@ -1,0 +1,52 @@
+<%- include("partials/header.ejs") %>
+<main>
+<div class="container1">
+    <p class="blogName">Ayomikun's Blog</p>
+    <div class="dropdown">
+        <button onclick="toggleMenu()" class="dropbtn">Menu</button>
+        <div class="dropdownContent" id="menu">
+            <p class="links"><a href="/">HOME</a></p> 
+            <p class="links"><a href="/about">ABOUT</a></p>
+            <p class="links"><a href="/contact">CONTACT</a></p>
+        </div>
+    </div>
+</div>
+
+<div class="contactPage">
+    <h1>Get in touch </h1>
+
+      <div>
+        <ul class="info-list">
+          <li class="info-item">
+            <div class="icon">✉</div>
+            <div class="info-text">
+              <span>Email</span>
+              <p>onifadeayomikun@gmail.com</p>
+            </div>
+          </li>
+          <li class="info-item">
+            <div class="icon">#</div>
+            <div class="info-text">
+              <span>Socials</span> <br>  <br>
+              <p class="links"><a href="https://x.com/ayomikunonifad1">X</a> fka Twitter</p>
+            </div>
+          </li>
+          <li class="info-item">
+            <div class="icon">◎</div>
+            <div class="info-text">
+              <span>Location</span>
+              <p>GMT+1</p>
+            </div>
+          </li>
+        </ul>
+
+</div>
+</main>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('menu').classList.toggle('open');
+    }
+</script>
+
+<%- include("partials/footer.ejs") %>

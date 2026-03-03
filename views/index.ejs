@@ -1,0 +1,41 @@
+<%- include("partials/header.ejs") %>
+<main>
+<div class="container1">
+    <p class="blogName">Ayomikun's Blog</p>
+    <div class="dropdown">
+        <button onclick="toggleMenu()" class="dropbtn">Menu</button>
+        <div class="dropdownContent" id="menu">
+            <p class="links"><a href="/">HOME</a></p> 
+            <p class="links"><a href="/about">ABOUT</a></p>
+            <p class="links"><a href="/contact">CONTACT</a></p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <a id="newPostBtn" href="/new">New Post</a>
+    <div class="post">
+        <% posts.forEach(post=> { %>
+            <li>
+                <h2> <%= post.title %> </h2>
+                <small> <%= post.date %> </small>
+                <p> <%= post.content %> </p>
+                <p><strong>Type:</strong> <%= post.type %> </p>
+                <small>By: <%= post.author %> </small> <br>
+                <a class="edit edit-delete" href="/modify/<%= post.id %>">Edit</a>
+                <a class="delete edit-delete" href="/delete/<%= post.id %>">Delete</a>
+            </li>    
+        <% }); %>    
+    </div>
+  
+
+</div>
+</main>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('menu').classList.toggle('open');
+    }
+</script>
+
+<%- include("partials/footer.ejs") %>
